@@ -401,8 +401,8 @@ PRODUCT_PACKAGES += \
 # QMI
 PRODUCT_PACKAGES += \
     libjson \
-    libqti_vndfwk_detect \
-    libqti_vndfwk_detect.vendor
+#    libqti_vndfwk_detect \
+#    libqti_vndfwk_detect.vendor
 
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     ro.vendor.qti.va_aosp.support=1
@@ -458,9 +458,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
 	$(LOCAL_PATH) \
     hardware/google/interfaces \
-#    hardware/google/pixel \
-    hardware/qcom/wlan \
-#    hardware/qcom/wlan/legacy
+    hardware/google/pixel/power-libperfmgr \
+    hardware/qcom/wlan 
+#    hardware/qcom/wlan/wcn6740
 
 # Telephony
 PRODUCT_PACKAGES += \
@@ -470,10 +470,10 @@ PRODUCT_PACKAGES += \
     qti_telephony_hidl_wrapper.xml \
     qti-telephony-utils \
     qti_telephony_utils.xml \
-    telephony-ext
+#    telephony-ext
 
-PRODUCT_BOOT_JARS += \
-    telephony-ext
+#PRODUCT_BOOT_JARS += \
+#    telephony-ext
 
 # Thermal
 PRODUCT_PACKAGES += \
